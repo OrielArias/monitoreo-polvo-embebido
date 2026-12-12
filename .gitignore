@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Datos, modelos y resultados (no se versionan)
+CV/
+Scripts/dataset_yolo*/
+resultados_*/
+*.sqlite
+*.sqlite-*
+*.pt
+*.pkl
+*.zip
+*_ncnn_model/
+camara_params.json

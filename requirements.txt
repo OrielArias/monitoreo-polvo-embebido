@@ -1,0 +1,13 @@
+numpy
+pillow        # fuentes_video.py (carpeta de imágenes, guardado de frames)
+opencv-python
+scikit-learn
+joblib
+matplotlib
+openpyxl      # lectura del Excel de URDE DustReadings (analisis_dustreadings.py)
+# pandas      # solo si usas cargar_datos_reales() con datos de laboratorio
+# ultralytics # modelo YOLOv8 (entrenamiento en GPU/Colab; inferencia en la Pi)
+# pyserial    # solo en la Raspberry Pi, para leer el PMS5003T por UART (lcs_reader.py)
+# smbus2      # solo en la Raspberry Pi, para leer el SHT3x/SHT4x por I2C (sht_reader.py)
+# picamera2   # solo en la Raspberry Pi (Camera Module 3). En Pi OS se instala con:
+#             #   sudo apt install python3-picamera2
